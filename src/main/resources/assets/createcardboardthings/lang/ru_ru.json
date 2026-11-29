@@ -51,5 +51,9 @@
   "tooltip.createcardboardthings.cardboard_tnt": "Заставит вас сиять. И не только вас",
   "tooltip.createcardboardthings.cardboard_goggles": "Шикарный лук, что сносит всех на пути",
   "tooltip.createcardboardthings.color_cardboard": "Используйте цвет в хаосе. Попробуйте на рычагах или кнопках",
-  "tooltip.createcardboardthings.cardboard_jukebox": "Компрессированный. В прямом и в переносном смысле"
+  "tooltip.createcardboardthings.cardboard_jukebox": "Компрессированный. В прямом и в переносном смысле",
+
+  "curios.identifier.goggles": "Очки",
+  "curios.identifier.leggings": "Поножи",
+  "curios.identifier.boots": "Ботинки"
 }
