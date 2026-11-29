@@ -28,7 +28,7 @@
   "item.createcardboardthings.green_cardboard": "Зелёный картон",
   "item.createcardboardthings.red_cardboard": "Красный картон",
   "item.createcardboardthings.black_cardboard": "Чёрный картон",
-  
+
   "block.createcardboardthings.cardboard_tnt": "Картонный динамит",
   "block.createcardboardthings.cardboard_jukebox": "Картонный проигрыватель",
 
@@ -51,5 +51,9 @@
   "tooltip.createcardboardthings.cardboard_tnt": "Заставит вас сиять. И не только вас",
   "tooltip.createcardboardthings.cardboard_goggles": "Шикарный лук, что сносит всех на пути",
   "tooltip.createcardboardthings.color_cardboard": "Используйте цвет в хаосе. Попробуйте на рычагах или кнопках",
-  "tooltip.createcardboardthings.cardboard_jukebox": "Компрессированный. В прямом и в переносном смысле"
+  "tooltip.createcardboardthings.cardboard_jukebox": "Компрессированный. В прямом и в переносном смысле",
+
+  "curios.identifier.goggles": "Очки",
+  "curios.identifier.leggings": "Поножи",
+  "curios.identifier.boots": "Ботинки"
 }
